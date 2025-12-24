@@ -1,3 +1,2 @@
-﻿# test.py
-def hello():
-    print("Testing workflow fix")
+﻿# Test deployment
+print('Hello from AI Code Review!')
