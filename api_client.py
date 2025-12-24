@@ -1,4 +1,4 @@
-﻿# API Client
+# API Client
 
 def call_api(endpoint, data):
     response = requests.post(endpoint, json=data)
